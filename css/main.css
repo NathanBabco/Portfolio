@@ -1,23 +1,97 @@
-#Lemon {
-    width: 200px;
-    height: 300px;
-    background-color: darkcyan;
-    border-radius: 15px;
-
-    transition: width 3s;
+:root {
+    --primary-color: #22577a;
+    --secondary-color: #38a3a5;
+    --accent-one: #f06449;
+    --accent-two: #57cc99;
+    --background-color: #f1fdff;
+    --logo-size: 75px;
 }
 
-#Lemon:hover {
-    width:300px;
+* {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #0f2635;
+}
+
+body {
+    background-color: var(--background-color);
+}
+
+header, footer {
+    display: grid;
+    grid-template-columns: var(--logo-size) 1fr;
+    grid-template-rows: 1fr;
+
+    text-align: center;
+    align-items: center;
+    background-color: var(--secondary-color);
+    padding: 10px;
+    border-bottom: 11px double var(--background-color);
+    padding-right: var(--logo-size);
+
+}
+
+footer {
+    border-top: 11px double var(--background-color);
+    border-bottom: 0px;
+}
+
+#banner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 100px;
+    ul {list-style-type: none;}
+    li {padding: 4px;}
+    img {width:100%;}
+}
+
+#links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    text-align: center;
+    padding: 20px;
+    padding-top:100px;
+
+    button {
+        box-shadow: 0px 10px 14px -7px #276873;
+        background: linear-gradient(to bottom, #599bb3 5%, #408c99 100%);
+        background-color: #599bb3;
+        border-radius: 15px;
+        display: inline-block;
+        cursor: pointer;
+        font-size: 20px;
+        font-weight: bold;
+        padding: 32px 76px;
+        text-decoration: none;
+        text-shadow: 0px 2px 0px #3a98d7;
+    }
+
+    button:hover {
+        background: linear-gradient(to bottom, #408c99 5%, #599bb3 100%);
+        background-color: #408c99;
+    }
+
+    button:active {
+        position: relative;
+        top: 1px;
+    }
+}
+
+
+
+#button {
+    margin: 50px;
+
 }
 
 .logo {
-    width: 100px;
-    height: 100px;
+    width: var(--logo-size);
+    height: var(--logo-size);
 }
 
-#ButtonSection
-
-section {
-    width:50%;
+#break {
+    width: 100%;
 }
+
+#ButtonSection {}
