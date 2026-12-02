@@ -42,7 +42,10 @@ footer {
     padding: 100px;
     ul {list-style-type: none;}
     li {padding: 4px;}
-    img {width:100%;}
+    img {
+        width:70%;
+        border-radius: 10%;
+    }
 }
 
 #links {
@@ -51,7 +54,6 @@ footer {
     gap: 50px;
     text-align: center;
     padding: 20px;
-    padding-top:100px;
 
     button {
         box-shadow: 0px 10px 14px -7px #276873;
@@ -65,6 +67,8 @@ footer {
         padding: 32px 76px;
         text-decoration: none;
         text-shadow: 0px 2px 0px #3a98d7;
+        margin: 50px;
+
     }
 
     button:hover {
@@ -78,11 +82,8 @@ footer {
     }
 }
 
-
-
-#button {
-    margin: 50px;
-
+#hello {
+    max-width:fit-content;
 }
 
 .logo {
