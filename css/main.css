@@ -3,14 +3,18 @@
     --secondary-color: #38a3a5;
     --accent-one: #f06449;
     --accent-two: #57cc99;
-    --background-color: #f1fdff;
+    --background-color: #f1fdff; 
     --logo-size: 75px;
+    --link-size: 40px;
 }
 
 * {
     margin: 0;
+    padding:0;
     font-family: Arial, Helvetica, sans-serif;
     color: #0f2635;
+    /*border: 2px solid var(--accent-one);
+    Man I love debugging /j */
 }
 
 body {
@@ -19,39 +23,51 @@ body {
 
 header, footer {
     display: grid;
-    grid-template-columns: var(--logo-size) 1fr;
     grid-template-rows: 1fr;
-
+    width:auto;
     text-align: center;
     align-items: center;
     background-color: var(--secondary-color);
     padding: 10px;
     border-bottom: 11px double var(--background-color);
-    padding-right: var(--logo-size);
+}
 
+header {
+    grid-template-columns: var(--logo-size) 1fr;
+    a {grid-row:1;}
+    h2 {grid-row: 1/3;}
 }
 
 footer {
+    width:100%;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
     border-top: 11px double var(--background-color);
     border-bottom: 0px;
+    padding-right: 0px;
+    a {text-align: left;}
 }
 
 #banner {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    padding: 100px;
+    padding: 10%;
     ul {list-style-type: none;}
     li {padding: 4px;}
     img {
         width:70%;
         border-radius: 10%;
+        margin-left:auto;
+        margin-right:auto;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5)
     }
 }
 
 #links {
     display: grid;
+    flex-wrap: wrap;
     grid-template-columns: 1fr 1fr;
-    gap: 50px;
+    gap: 10%;
     text-align: center;
     padding: 20px;
 
@@ -68,12 +84,10 @@ footer {
         text-decoration: none;
         text-shadow: 0px 2px 0px #3a98d7;
         margin: 50px;
-
     }
 
     button:hover {
         background: linear-gradient(to bottom, #408c99 5%, #599bb3 100%);
-        background-color: #408c99;
     }
 
     button:active {
@@ -95,4 +109,23 @@ footer {
     width: 100%;
 }
 
-#ButtonSection {}
+@media (max-width: 800px) {
+    #links {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+
+        button {
+            margin: 1rem 0;
+            padding: 1rem 2rem;
+            width:auto;
+        }
+    }
+
+    #banner {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        img {
+            margin-top:40px;
+        }
+    }
+}
