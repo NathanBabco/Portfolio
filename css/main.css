@@ -22,6 +22,12 @@ body {
     background-color: var(--background-color);
 }
 
+main h1 {
+    padding:0%;
+    padding-left:20%;
+    padding-top:5%;
+}
+
 header, footer {
     display: grid;
     grid-template-rows: 1fr;
@@ -41,6 +47,7 @@ header {
 
 article {
     display:flexbox;
+    margin-top:0%;
     margin:10%;
     padding:5%;
     border: 10px double var(--accent-two);
