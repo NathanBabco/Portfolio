@@ -134,6 +134,10 @@ footer {
     height: var(--logo-size);
 }
 
+#about {
+    width:80%;
+}
+
 #break {
     width: 100%;
 }
